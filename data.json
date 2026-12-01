@@ -1,21 +1,21 @@
 {
- "updated_at": "2026-12-01T19:08:05+08:00",
+ "updated_at": "2026-12-01T19:37:29+08:00",
  "account": {
-  "equity": 102054.83028969984,
+  "equity": 102234.5870495417,
   "available": 46866.879842365466,
   "margin_used_usdt": 42507.09,
   "margin_partial": false,
-  "upl_total": 4029.09,
+  "upl_total": 4203.8,
   "peak_equity": 102713.6163817101,
   "stop_line": 51356.80819085505,
-  "drawdown_pct": 0.6413814596519031,
-  "distance_to_stop_pct": 49.67723914187099,
+  "drawdown_pct": 0.46637373801366766,
+  "distance_to_stop_pct": 49.7657205129922,
   "baseline_equity": 102664.0,
   "target_equity": 205328.0,
-  "goal_progress_pct": -0.5933625324360674,
+  "goal_progress_pct": -0.4182702314913661,
   "positions_count": 6,
   "snapshot_source": "live",
-  "total_open_risk_est": 13365.85,
+  "total_open_risk_est": 13375.97,
   "day_start_equity": 102638.98977048617,
   "day_realized_est": 0.0
  },
@@ -28,7 +28,7 @@
    "ct_val": 0.1,
    "entry": 2123.306052051169,
    "mark": null,
-   "upl": 927.3527400000004,
+   "upl": 939.1411400000004,
    "upl_ratio": null,
    "sl": 2120.12,
    "tp": 782.76,
@@ -36,16 +36,16 @@
    "legacy": true,
    "liq_px": 3188.2176670591616,
    "margin_usdt": 2446.702005768623,
-   "mmr_usdt": 15.544728320000003,
+   "mmr_usdt": 15.497574720000003,
    "lever": 2.0,
-   "dist_to_liq_pct": 86.0223,
+   "dist_to_liq_pct": 86.5229,
    "risk": {
-    "mark": 1713.89,
-    "dist_to_sl_pct": 23.7022,
-    "risk_left_usdt": 920.92,
+    "mark": 1709.29,
+    "dist_to_sl_pct": 24.0351,
+    "risk_left_usdt": 931.35,
     "pnl_at_sl_usdt": 7.22,
     "breakeven_locked": true,
-    "r_multiple": 128.3928,
+    "r_multiple": 130.0249,
     "r_basis": "current_sl"
    }
   },
@@ -57,7 +57,7 @@
    "ct_val": 1.0,
    "entry": 86.59,
    "mark": null,
-   "upl": 812.1200000000006,
+   "upl": 817.8079999999999,
    "upl_ratio": null,
    "sl": 86.3,
    "tp": 38.5,
@@ -65,16 +65,16 @@
    "legacy": true,
    "liq_px": 129.64982197911488,
    "margin_usdt": 2767.0825032,
-   "mmr_usdt": 23.30184,
+   "mmr_usdt": 23.273400000000002,
    "lever": 2.0,
-   "dist_to_liq_pct": 75.8679,
+   "dist_to_liq_pct": 76.0112,
    "risk": {
-    "mark": 73.72,
-    "dist_to_sl_pct": 17.0646,
-    "risk_left_usdt": 795.06,
+    "mark": 73.66,
+    "dist_to_sl_pct": 17.1599,
+    "risk_left_usdt": 798.85,
     "pnl_at_sl_usdt": 18.33,
     "breakeven_locked": true,
-    "r_multiple": 44.3103,
+    "r_multiple": 44.6207,
     "r_basis": "current_sl"
    }
   },
@@ -86,7 +86,7 @@
    "ct_val": 1000.0,
    "entry": 0.06958,
    "mark": null,
-   "upl": 796.0774720000005,
+   "upl": 797.5034080000004,
    "upl_ratio": null,
    "sl": 0.0694756,
    "tp": 0.0305701,
@@ -94,16 +94,16 @@
    "legacy": true,
    "liq_px": 0.1003514108073991,
    "margin_usdt": 2452.451850167327,
-   "mmr_usdt": 30.066374831999997,
+   "mmr_usdt": 30.057106247999997,
    "lever": 2.0,
-   "dist_to_liq_pct": 69.0841,
+   "dist_to_liq_pct": 69.1696,
    "risk": {
-    "mark": 0.05935,
-    "dist_to_sl_pct": 17.0608,
-    "risk_left_usdt": 788.99,
+    "mark": 0.05932,
+    "dist_to_sl_pct": 17.12,
+    "risk_left_usdt": 791.32,
     "pnl_at_sl_usdt": 8.13,
     "breakeven_locked": true,
-    "r_multiple": 97.8602,
+    "r_multiple": 98.0354,
     "r_basis": "current_sl"
    }
   },
@@ -115,7 +115,7 @@
    "ct_val": 1000000.0,
    "entry": 3.82e-06,
    "mark": null,
-   "upl": 556.1569999999981,
+   "upl": 715.0589999999999,
    "upl_ratio": null,
    "sl": 4.55e-06,
    "tp": 1.4e-06,
@@ -123,16 +123,16 @@
    "legacy": true,
    "liq_px": 5.5767084222e-06,
    "margin_usdt": 14502.73813443811,
-   "mmr_usdt": 297.94125,
+   "mmr_usdt": 296.35222999999996,
    "lever": 2.0,
-   "dist_to_liq_pct": 48.6726,
+   "dist_to_liq_pct": 49.2296,
    "risk": {
-    "mark": 3.751e-06,
-    "dist_to_sl_pct": 21.301,
-    "risk_left_usdt": 6348.13,
+    "mark": 3.737e-06,
+    "dist_to_sl_pct": 21.7554,
+    "risk_left_usdt": 6459.37,
     "pnl_at_sl_usdt": -5799.92,
     "breakeven_locked": false,
-    "r_multiple": 0.0959,
+    "r_multiple": 0.1233,
     "r_basis": "current_sl"
    }
   },
@@ -144,7 +144,7 @@
    "ct_val": 100.0,
    "entry": 1.0113213113132915,
    "mark": null,
-   "upl": 502.7819000000036,
+   "upl": 533.1179000000037,
    "upl_ratio": null,
    "sl": 1.183,
    "tp": 0.4411,
@@ -152,16 +152,16 @@
    "legacy": true,
    "liq_px": 1.497273154254009,
    "margin_usdt": 4998.234141163528,
-   "mmr_usdt": 48.618496,
+   "mmr_usdt": 48.466816,
    "lever": 2.0,
-   "dist_to_liq_pct": 55.7064,
+   "dist_to_liq_pct": 56.1449,
    "risk": {
-    "mark": 0.9616,
-    "dist_to_sl_pct": 23.0241,
-    "risk_left_usdt": 2238.8,
+    "mark": 0.9589,
+    "dist_to_sl_pct": 23.3705,
+    "risk_left_usdt": 2266.1,
     "pnl_at_sl_usdt": -1736.01,
     "breakeven_locked": false,
-    "r_multiple": 0.2896,
+    "r_multiple": 0.3071,
     "r_basis": "current_sl"
    }
   },
@@ -173,7 +173,7 @@
    "ct_val": 1.0,
    "entry": 44.36496803744054,
    "mark": null,
-   "upl": 434.59790000000254,
+   "upl": 401.1656899999994,
    "upl_ratio": null,
    "sl": 53.2745,
    "tp": 14.9051,
@@ -181,16 +181,16 @@
    "legacy": true,
    "liq_px": 67.1975497160958,
    "margin_usdt": 15339.88208733942,
-   "mmr_usdt": 284.7805177,
+   "mmr_usdt": 285.1148398,
    "lever": 2.0,
-   "dist_to_liq_pct": 53.8405,
+   "dist_to_liq_pct": 53.6646,
    "risk": {
-    "mark": 43.68,
-    "dist_to_sl_pct": 21.9654,
-    "risk_left_usdt": 6252.74,
+    "mark": 43.73,
+    "dist_to_sl_pct": 21.826,
+    "risk_left_usdt": 6220.15,
     "pnl_at_sl_usdt": -5806.34,
     "breakeven_locked": false,
-    "r_multiple": 0.0748,
+    "r_multiple": 0.0691,
     "r_basis": "current_sl"
    }
   }
@@ -255,12 +255,12 @@
   "risk_level": "caution",
   "bias": "bearish",
   "bias_cn": "偏空",
-  "updated_at": "2026-12-01T19:02:00+08:00",
+  "updated_at": "2026-12-01T19:33:22+08:00",
   "items": [
    {
-    "title": "19:02：本窗口（18:53–19:02）没有新的已确认重大交易所停提、大额黑客或美国宏观数据公布，也没有新的全局或币级high，全局维持caution、偏空。欧易系统状态接口返回正常、无异常事件；PANews快讯层本窗口无新增重大事件（多为Cobo Wallet关闭、Polygon质押奖励到期、Circle下线CCTP V1等次要消息）；社交与镜像搜索未见PeckShield/SlowMist新警报，本窗口检索到的巨鲸条目均为今日早些时候的旧闻（巨鲸9月30日–11月21日累计抄底约12.1万枚BTC、币安百万富翁稳定币流入缩水等）。补记一条今日已确认但此前未入档的次要安全事件：矿池软件Luxor Commander遭入侵，约13 EH/s算力被短暂重定向至OCEAN矿池，涉案约1.05万美元，Luxor已在2小时内修复并承诺全额赔偿，市场无影响。Cosmos Hub v29.2.0重启定于今晚19:00，截至19:02尚无出块恢复的确认消息，ATOM不在交易币池内，下一轮继续核对。延续的观察点未变：比特币现货ETF 11月30日净流出4.235亿美元，连续第9个交易日净流出，11月合计流出约62亿美元创月度纪录；美国ISM制造业PMI与JOLTS仍定于今晚23:00（北京时间）公布；美联储12月9日议息加息概率约95%–100%；Liquid Federation钱包约4000枚BTC被盗事件已近10小时且无升级；ENA 12月1–2日计划内代币解锁与XRP托管释放及PEPE巨鲸转移的caution标记原样保留（均在6小时有效期内）。",
+    "title": "19:33：本窗口（19:22–19:33）没有新的已确认重大交易所停提、大额黑客或美国宏观数据公布，也没有新的全局或币级high，全局维持caution、偏空。欧易系统状态接口返回正常、无异常事件（code 0，data 空）；PANews/吴说快讯层本窗口无新增重大事件；社交与镜像搜索未见PeckShield/SlowMist新警报。欧易今日14:51公告将于12月4日16:00下线SOPHUSDT永续与SOPHUSD X-合约，SOPH不在交易币池内，不影响持仓。Strategy今日披露增持1,195枚BTC（总持仓852,500枚），规模较小，仅作记录。延续的观察点未变：比特币现货ETF 11月30日净流出4.235亿美元，连续第9个交易日净流出，11月合计流出约62亿美元创月度纪录；美国ISM制造业PMI与JOLTS仍定于今晚23:00（北京时间）公布；美联储12月9日议息加息概率约95%–100%；ENA 12月1–2日计划内代币解锁、XRP托管释放及PEPE巨鲸转移的caution标记原样保留（均在6小时有效期内）。",
     "source": "综合扫描",
-    "time": "2026-12-01T19:02:00+08:00",
+    "time": "2026-12-01T19:33:22+08:00",
     "level": "caution"
    },
    {
@@ -284,34 +284,34 @@
   ]
  },
  "health": {
-  "last_cycle_at": "2026-12-01T19:07:59+08:00",
-  "last_news_at": "2026-12-01T19:02:00+08:00",
+  "last_cycle_at": "2026-12-01T19:37:26+08:00",
+  "last_news_at": "2026-12-01T19:33:22+08:00",
   "consecutive_failures": 0,
   "last_error_at": "2026-12-01T16:12:01+08:00",
-  "last_success_at": "2026-12-01T19:07:20+08:00",
+  "last_success_at": "2026-12-01T19:36:30+08:00",
   "paused": null,
   "items": [
    {
     "key": "trading_cycle",
     "label": "交易循环",
-    "last_at": "2026-12-01T19:06:51+08:00",
-    "age_minutes": 1.2,
+    "last_at": "2026-12-01T19:36:26+08:00",
+    "age_minutes": 1.0,
     "status": "ok",
     "note": "连续失败 0 次"
    },
    {
     "key": "news_scan",
     "label": "新闻扫描",
-    "last_at": "2026-12-01T19:02:00+08:00",
-    "age_minutes": 6.1,
+    "last_at": "2026-12-01T19:33:22+08:00",
+    "age_minutes": 4.1,
     "status": "ok",
     "note": "当前风险等级 caution"
    },
    {
     "key": "dashboard_refresh",
     "label": "看板刷新",
-    "last_at": "2026-12-01T19:07:59+08:00",
-    "age_minutes": 0.1,
+    "last_at": "2026-12-01T19:37:26+08:00",
+    "age_minutes": 0.0,
     "status": "ok",
     "note": "约每 2 分钟对账一次"
    },
@@ -319,15 +319,15 @@
     "key": "inspection",
     "label": "巡检",
     "last_at": "2026-12-01T18:02:11+08:00",
-    "age_minutes": 65.9,
+    "age_minutes": 95.3,
     "status": "ok",
     "note": "全部正常：消息扫描9分钟前更新，交易循环10分钟前更新，接口连续失败0次，权益102322.57较峰值仅跌0.38%，6个 legacy 空头持仓浮盈约4328.70 USDT，消息面 caution 偏空。"
    },
    {
     "key": "decision_log",
     "label": "决策留痕",
-    "last_at": "2026-12-01T19:07:41+08:00",
-    "age_minutes": 0.4,
+    "last_at": "2026-12-01T19:37:09+08:00",
+    "age_minutes": 0.3,
     "status": "ok",
     "note": "最近一轮扫描 30 个币，0 条决定"
    }
@@ -349,8 +349,8 @@
     "equity": 102713.62
    },
    {
-    "t": "2026-12-01T19:08:05+08:00",
-    "equity": 102054.83
+    "t": "2026-12-01T19:37:29+08:00",
+    "equity": 102234.59
    }
   ]
  },
@@ -1075,10 +1075,10 @@
    },
    {
     "t": "2026-12-01T19:00:00+08:00",
-    "open": 102054.83,
-    "high": 102054.83,
-    "low": 102054.83,
-    "close": 102054.83
+    "open": 102234.59,
+    "high": 102234.59,
+    "low": 102234.59,
+    "close": 102234.59
    }
   ]
  },
@@ -1089,7 +1089,7 @@
   },
   {
    "t": "2026-12-01T19:00:00+08:00",
-   "dd_pct": -0.6414
+   "dd_pct": -0.4664
   }
  ],
  "funding_by_coin": [
@@ -1496,6 +1496,88 @@
      "note": "离向下突破还差 9.08%"
     }
    ]
+  },
+  {
+   "t": "2026-12-01 19:22:08",
+   "scanned_coins": 30,
+   "sleeves": [
+    "donchian_1d",
+    "fast_15m"
+   ],
+   "decisions": 1,
+   "nearest": [
+    {
+     "symbol": "ENA",
+     "sleeve": "fast_15m",
+     "dist_pct": 0.29,
+     "note": "量已达标，离向上突破还差 0.29%"
+    },
+    {
+     "symbol": "ETH",
+     "sleeve": "fast_15m",
+     "dist_pct": 0.41,
+     "note": "量已达标，离向上突破还差 0.41%"
+    },
+    {
+     "symbol": "ADA",
+     "sleeve": "fast_15m",
+     "dist_pct": 0.46,
+     "note": "量已达标，离向上突破还差 0.46%"
+    },
+    {
+     "symbol": "DOGE",
+     "sleeve": "fast_15m",
+     "dist_pct": 0.71,
+     "note": "量已达标，离向下突破还差 0.71%"
+    },
+    {
+     "symbol": "WLD",
+     "sleeve": "fast_15m",
+     "dist_pct": 1.36,
+     "note": "量已达标，离向上突破还差 1.36%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-01 19:37:09",
+   "scanned_coins": 30,
+   "sleeves": [
+    "donchian_1d",
+    "fast_15m"
+   ],
+   "decisions": 0,
+   "nearest": [
+    {
+     "symbol": "ENA",
+     "sleeve": "fast_15m",
+     "dist_pct": 0.34,
+     "note": "量已达标，离向上突破还差 0.34%"
+    },
+    {
+     "symbol": "BTC",
+     "sleeve": "donchian_1d",
+     "dist_pct": 7.52,
+     "note": "离向下突破还差 7.52%"
+    },
+    {
+     "symbol": "ETH",
+     "sleeve": "donchian_1d",
+     "dist_pct": 7.72,
+     "note": "离向下突破还差 7.72%"
+    },
+    {
+     "symbol": "XRP",
+     "sleeve": "donchian_1d",
+     "dist_pct": 8.83,
+     "note": "离向下突破还差 8.83%"
+    },
+    {
+     "symbol": "SHIB",
+     "sleeve": "donchian_1d",
+     "dist_pct": 9.08,
+     "note": "离向下突破还差 9.08%"
+    }
+   ]
   }
  ],
  "events_feed": [
@@ -1537,13 +1619,13 @@
  ],
  "exposure": {
   "long_notional": 0.0,
-  "short_notional": 81161.07,
-  "net_notional": -81161.07,
-  "total_notional": 81161.07,
+  "short_notional": 81038.56,
+  "net_notional": -81038.56,
+  "total_notional": 81038.56,
   "long_pct": 0.0,
   "short_pct": 100.0,
-  "stress_plus10": -8116.11,
-  "stress_minus10": 8116.11,
+  "stress_plus10": -8103.86,
+  "stress_minus10": 8103.86,
   "note": "压力估算为粗略口径：假设全市场同涨/同跌 10%、持仓数量不变，未考虑止损触发；真实最坏情况以各仓止损价为准（见各仓 pnl_at_sl）"
  },
  "performance": {
@@ -1729,16 +1811,16 @@
   }
  ],
  "estimate_errors": {
-  "count": 26,
+  "count": 41,
   "last": {
-   "t": "2026-12-01T19:07:59+08:00",
-   "est": 102055.1535,
-   "actual": 102054.8303,
-   "err_usdt": 0.3232,
-   "err_pct": 0.0003
+   "t": "2026-12-01T19:37:26+08:00",
+   "est": 102242.3965,
+   "actual": 102234.587,
+   "err_usdt": 7.8095,
+   "err_pct": 0.0076
   },
-  "mean_abs_err_usdt": 3.9765,
-  "mean_abs_err_pct": 0.0039,
+  "mean_abs_err_usdt": 2.7833,
+  "mean_abs_err_pct": 0.0027,
   "note": "页面实时估算与交易所对账的差值统计"
  }
 }
