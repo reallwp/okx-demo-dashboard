@@ -1,0 +1,1656 @@
+{
+ "updated_at": "2026-12-01T18:51:06+08:00",
+ "account": {
+  "equity": 102143.24558657147,
+  "available": 46866.879842365466,
+  "margin_used_usdt": 42507.09,
+  "margin_partial": false,
+  "upl_total": 4140.88,
+  "peak_equity": 102713.6163817101,
+  "stop_line": 51356.80819085505,
+  "drawdown_pct": 0.5553020283299026,
+  "distance_to_stop_pct": 49.720798574656996,
+  "baseline_equity": 102664.0,
+  "target_equity": 205328.0,
+  "goal_progress_pct": -0.5072414998719388,
+  "positions_count": 6,
+  "snapshot_source": "live",
+  "total_open_risk_est": 13365.85,
+  "day_start_equity": 102638.98977048617,
+  "day_realized_est": 0.0
+ },
+ "positions": [
+  {
+   "instId": "ETH-USDT-SWAP",
+   "symbol": "ETH",
+   "side": "short",
+   "size": 22.67,
+   "ct_val": 0.1,
+   "entry": 2123.306052051169,
+   "mark": null,
+   "upl": 935.922,
+   "upl_ratio": null,
+   "sl": 2120.12,
+   "tp": 782.76,
+   "strategy": "donchian_1d",
+   "legacy": true,
+   "liq_px": 3188.2176670591616,
+   "margin_usdt": 2446.702005768623,
+   "mmr_usdt": 15.510451280000003,
+   "lever": 2.0,
+   "dist_to_liq_pct": 86.416,
+   "risk": {
+    "mark": 1710.27,
+    "dist_to_sl_pct": 23.9641,
+    "risk_left_usdt": 929.13,
+    "pnl_at_sl_usdt": 7.22,
+    "breakeven_locked": true,
+    "r_multiple": 129.5792,
+    "r_basis": "current_sl"
+   }
+  },
+  {
+   "instId": "SOL-USDT-SWAP",
+   "symbol": "SOL",
+   "side": "short",
+   "size": 63.2,
+   "ct_val": 1.0,
+   "entry": 86.59,
+   "mark": null,
+   "upl": 822.8640000000007,
+   "upl_ratio": null,
+   "sl": 86.3,
+   "tp": 38.5,
+   "strategy": "donchian_1d",
+   "legacy": true,
+   "liq_px": 129.64982197911488,
+   "margin_usdt": 2767.0825032,
+   "mmr_usdt": 23.248119999999997,
+   "lever": 2.0,
+   "dist_to_liq_pct": 76.2265,
+   "risk": {
+    "mark": 73.57,
+    "dist_to_sl_pct": 17.3032,
+    "risk_left_usdt": 804.54,
+    "pnl_at_sl_usdt": 18.33,
+    "breakeven_locked": true,
+    "r_multiple": 44.8966,
+    "r_basis": "current_sl"
+   }
+  },
+  {
+   "instId": "DOGE-USDT-SWAP",
+   "symbol": "DOGE",
+   "side": "short",
+   "size": 77.92,
+   "ct_val": 1000.0,
+   "entry": 0.06958,
+   "mark": null,
+   "upl": 809.0199840000001,
+   "upl_ratio": null,
+   "sl": 0.0694756,
+   "tp": 0.0305701,
+   "strategy": "donchian_1d",
+   "legacy": true,
+   "liq_px": 0.1003514108073991,
+   "margin_usdt": 2452.451850167327,
+   "mmr_usdt": 29.982248503999998,
+   "lever": 2.0,
+   "dist_to_liq_pct": 69.5698,
+   "risk": {
+    "mark": 0.05918,
+    "dist_to_sl_pct": 17.3971,
+    "risk_left_usdt": 802.23,
+    "pnl_at_sl_usdt": 8.13,
+    "breakeven_locked": true,
+    "r_multiple": 99.4511,
+    "r_basis": "current_sl"
+   }
+  },
+  {
+   "instId": "SHIB-USDT-SWAP",
+   "symbol": "SHIB",
+   "side": "short",
+   "size": 7945.1,
+   "ct_val": 1000000.0,
+   "entry": 3.82e-06,
+   "mark": null,
+   "upl": 635.6079999999973,
+   "upl_ratio": null,
+   "sl": 4.55e-06,
+   "tp": 1.4e-06,
+   "strategy": "donchian_1d",
+   "legacy": true,
+   "liq_px": 5.5767084222e-06,
+   "margin_usdt": 14502.73813443811,
+   "mmr_usdt": 297.14674,
+   "lever": 2.0,
+   "dist_to_liq_pct": 48.9108,
+   "risk": {
+    "mark": 3.745e-06,
+    "dist_to_sl_pct": 21.4953,
+    "risk_left_usdt": 6395.81,
+    "pnl_at_sl_usdt": -5799.92,
+    "breakeven_locked": false,
+    "r_multiple": 0.1096,
+    "r_basis": "current_sl"
+   }
+  },
+  {
+   "instId": "XRP-USDT-SWAP",
+   "symbol": "XRP",
+   "side": "short",
+   "size": 101.12,
+   "ct_val": 100.0,
+   "entry": 1.0113213113132915,
+   "mark": null,
+   "upl": 493.6811000000034,
+   "upl_ratio": null,
+   "sl": 1.183,
+   "tp": 0.4411,
+   "strategy": "donchian_1d",
+   "legacy": true,
+   "liq_px": 1.497273154254009,
+   "margin_usdt": 4998.234141163528,
+   "mmr_usdt": 48.664,
+   "lever": 2.0,
+   "dist_to_liq_pct": 55.5608,
+   "risk": {
+    "mark": 0.9625,
+    "dist_to_sl_pct": 22.9091,
+    "risk_left_usdt": 2229.7,
+    "pnl_at_sl_usdt": -1736.01,
+    "breakeven_locked": false,
+    "r_multiple": 0.2844,
+    "r_basis": "current_sl"
+   }
+  },
+  {
+   "instId": "LTC-USDT-SWAP",
+   "symbol": "LTC",
+   "side": "short",
+   "size": 651.7,
+   "ct_val": 1.0,
+   "entry": 44.36496803744054,
+   "mark": null,
+   "upl": 443.786870000002,
+   "upl_ratio": null,
+   "sl": 53.2745,
+   "tp": 14.9051,
+   "strategy": "donchian_1d",
+   "legacy": true,
+   "liq_px": 67.1975497160958,
+   "margin_usdt": 15339.88208733942,
+   "mmr_usdt": 284.688628,
+   "lever": 2.0,
+   "dist_to_liq_pct": 53.8758,
+   "risk": {
+    "mark": 43.67,
+    "dist_to_sl_pct": 21.9934,
+    "risk_left_usdt": 6259.25,
+    "pnl_at_sl_usdt": -5806.34,
+    "breakeven_locked": false,
+    "r_multiple": 0.0764,
+    "r_basis": "current_sl"
+   }
+  }
+ ],
+ "strategies": [
+  {
+   "key": "donchian_1d",
+   "name": "日线突破",
+   "enabled": true,
+   "status_note": "主力运行中",
+   "max_pos": 15,
+   "positions_held": 6,
+   "live_closed_trades": 0,
+   "attribution_note": "实盘归因待积累：已平仓历史无法按策略拆分（多为接管前记录），策略实盘成绩自接管后逐笔登记",
+   "trial": null,
+   "backtest_note": "回测信号质量为正（平均每笔 +0.222R），近期半年偏弱"
+  },
+  {
+   "key": "fast_15m",
+   "name": "超短线追涨杀跌策略（15分钟）",
+   "enabled": true,
+   "status_note": "小仓试跑中 · 每笔风险 0.5%",
+   "max_pos": 15,
+   "positions_held": 0,
+   "live_closed_trades": 0,
+   "attribution_note": "实盘归因待积累：已平仓历史无法按策略拆分（多为接管前记录），策略实盘成绩自接管后逐笔登记",
+   "trial": {
+    "trades_done": 0,
+    "trades_target": 50,
+    "cum_r": null,
+    "kill_cum_r": -10,
+    "review_date": "2026-12-15"
+   },
+   "backtest_note": "试运行参数回测两段均为正，但优势很薄（+0.006R）"
+  },
+  {
+   "key": "ema_4h",
+   "name": "4小时趋势",
+   "enabled": false,
+   "status_note": "已停用 · 回测淘汰",
+   "max_pos": 3,
+   "positions_held": 0,
+   "live_closed_trades": 0,
+   "attribution_note": "实盘归因待积累：已平仓历史无法按策略拆分（多为接管前记录），策略实盘成绩自接管后逐笔登记",
+   "trial": null,
+   "backtest_note": "回测证伪已停用"
+  },
+  {
+   "key": "fast_1h",
+   "name": "快速追涨杀跌策略（1小时）",
+   "enabled": false,
+   "status_note": "已停用 · 回测淘汰",
+   "max_pos": 8,
+   "positions_held": 0,
+   "live_closed_trades": 0,
+   "attribution_note": "实盘归因待积累：已平仓历史无法按策略拆分（多为接管前记录），策略实盘成绩自接管后逐笔登记",
+   "trial": null,
+   "backtest_note": "回测证伪已停用"
+  }
+ ],
+ "news": {
+  "risk_level": "caution",
+  "bias": "bearish",
+  "bias_cn": "偏空",
+  "updated_at": "2026-12-01T18:42:00+08:00",
+  "items": [
+   {
+    "title": "18:42：本窗口（18:33–18:42）没有新的已确认重大交易所停提、大额黑客或美国宏观数据公布，也没有新的全局或币级high，全局维持caution、偏空。欧易系统状态接口返回正常、无异常事件；PANews快讯层无本窗口新增重大事件（仍为今日早些时候的Cobo Wallet App关闭、Circle下线CCTP V1、Polygon POL质押奖励到期、Meme平台XXYY停运等常规产品消息）；吴说层无新增重大快讯；社交搜索与镜像层未见PeckShield/SlowMist新警报，本窗口检索到的巨鲸条目均为11月30日旧闻（Cumberland 2.001亿USDT转移、Coinbase约1亿美元USDC转移等常规大额流转）。延续的观察点未变：比特币现货ETF 11月30日净流出4.235亿美元，连续第9个交易日净流出，11月合计流出约62亿美元创月度纪录；Cosmos重启仍定于今晚19:00（北京时间）；美国ISM制造业PMI与JOLTS仍定于今晚23:00（北京时间）公布；美联储12月9日议息加息概率约95%–100%；ENA 12月1–2日计划内代币解锁与XRP托管释放及PEPE巨鲸转移的caution标记原样保留（均在6小时有效期内）。",
+    "source": "综合扫描",
+    "time": "2026-12-01T18:42:00+08:00",
+    "level": "caution"
+   },
+   {
+    "title": "ENA计划内代币解锁在12月1–2日，各来源规模口径不一（约410万至2940万美元），属中等供应面利空；解锁本身已确认，具体规模待核实。",
+    "source": "ENA",
+    "time": "2026-12-01T15:53:00+08:00",
+    "level": "caution"
+   },
+   {
+    "title": "沉睡约三年的PEPE巨鲸钱包今日转移约1.06万亿枚PEPE（约367万美元）及4334枚ETH；链上分析认为更可能是钱包迁移而非立即抛售，出售意图未证实。",
+    "source": "PEPE",
+    "time": "2026-12-01T17:42:51+08:00",
+    "level": "caution"
+   },
+   {
+    "title": "Ripple于12月1日按惯例释放约9亿枚XRP托管（约8.5亿美元，Whale Alert监测），属计划内供应释放；实际抛压取决于回锁比例。",
+    "source": "XRP",
+    "time": "2026-12-01T17:22:31+08:00",
+    "level": "caution"
+   }
+  ]
+ },
+ "health": {
+  "last_cycle_at": "2026-12-01T18:51:04+08:00",
+  "last_news_at": "2026-12-01T18:42:00+08:00",
+  "consecutive_failures": 0,
+  "last_error_at": "2026-12-01T16:12:01+08:00",
+  "last_success_at": "2026-12-01T18:36:36.022833+08:00",
+  "paused": null,
+  "items": [
+   {
+    "key": "trading_cycle",
+    "label": "交易循环",
+    "last_at": "2026-12-01T18:36:36+08:00",
+    "age_minutes": 14.5,
+    "status": "ok",
+    "note": "连续失败 0 次"
+   },
+   {
+    "key": "news_scan",
+    "label": "新闻扫描",
+    "last_at": "2026-12-01T18:42:00+08:00",
+    "age_minutes": 9.1,
+    "status": "ok",
+    "note": "当前风险等级 caution"
+   },
+   {
+    "key": "dashboard_refresh",
+    "label": "看板刷新",
+    "last_at": "2026-12-01T18:51:04+08:00",
+    "age_minutes": 0.0,
+    "status": "ok",
+    "note": "约每 2 分钟对账一次"
+   },
+   {
+    "key": "inspection",
+    "label": "巡检",
+    "last_at": "2026-12-01T18:02:11+08:00",
+    "age_minutes": 48.9,
+    "status": "ok",
+    "note": "全部正常：消息扫描9分钟前更新，交易循环10分钟前更新，接口连续失败0次，权益102322.57较峰值仅跌0.38%，6个 legacy 空头持仓浮盈约4328.70 USDT，消息面 caution 偏空。"
+   },
+   {
+    "key": "decision_log",
+    "label": "决策留痕",
+    "last_at": "2026-12-01T18:37:26+08:00",
+    "age_minutes": 13.7,
+    "status": "ok",
+    "note": "最近一轮扫描 30 个币，0 条决定"
+   }
+  ],
+  "overall": "ok"
+ },
+ "history": {
+  "points": [
+   {
+    "t": "2026-12-01T16:22:53+08:00",
+    "equity": 102699.45
+   },
+   {
+    "t": "2026-12-01T16:37:29+08:00",
+    "equity": 102638.82
+   },
+   {
+    "t": "2026-12-01T16:52:53+08:00",
+    "equity": 102713.62
+   },
+   {
+    "t": "2026-12-01T18:51:06+08:00",
+    "equity": 102143.25
+   }
+  ]
+ },
+ "realized": {
+  "lifetime_pnl": 13076.65,
+  "recent_closes": [
+   {
+    "instId": "BTC-USDT-SWAP",
+    "symbol": "BTC",
+    "direction": "多",
+    "openAvgPx": 60442.03,
+    "closeAvgPx": 60475.8,
+    "size": 0.01,
+    "realizedPnl": -0.0026688915,
+    "fee": -0.0060458915,
+    "fundingFee": 0.0,
+    "closed_at": "2026-12-01T14:48:33+08:00"
+   },
+   {
+    "instId": "MET-USDT-SWAP",
+    "symbol": "MET",
+    "direction": "空",
+    "openAvgPx": 0.219900031118718,
+    "closeAvgPx": 0.1964976349774389,
+    "size": 6427.0,
+    "realizedPnl": 1474.7503488130935,
+    "fee": -13.380939,
+    "fundingFee": -15.940712186914126,
+    "closed_at": "2026-11-27T22:48:00+08:00"
+   },
+   {
+    "instId": "BTC-USDT-SWAP",
+    "symbol": "BTC",
+    "direction": "空",
+    "openAvgPx": 60280.35270065304,
+    "closeAvgPx": 61936.51843058774,
+    "size": 47.47,
+    "realizedPnl": -789.6037040208,
+    "fee": -29.008174363,
+    "fundingFee": 25.5863423422,
+    "closed_at": "2026-11-27T10:26:18+08:00"
+   },
+   {
+    "instId": "ZRO-USDT-SWAP",
+    "symbol": "ZRO",
+    "direction": "空",
+    "openAvgPx": 1.1323,
+    "closeAvgPx": 0.9839,
+    "size": 19.0,
+    "realizedPnl": 2.808693007311125,
+    "fee": -0.0201039,
+    "fundingFee": 0.0091969073111249,
+    "closed_at": "2026-11-25T20:42:23+08:00"
+   },
+   {
+    "instId": "ENA-USDT-SWAP",
+    "symbol": "ENA",
+    "direction": "空",
+    "openAvgPx": 0.1087700438596492,
+    "closeAvgPx": 0.1150020175438596,
+    "size": 2280.0,
+    "realizedPnl": -153.31799399999713,
+    "fee": -2.53993,
+    "fundingFee": 21.206536,
+    "closed_at": "2026-11-24T02:30:32+08:00"
+   },
+   {
+    "instId": "BTC-USDT-SWAP",
+    "symbol": "BTC",
+    "direction": "空",
+    "openAvgPx": 62769.89993708054,
+    "closeAvgPx": 57507.33352978188,
+    "size": 95.36,
+    "realizedPnl": 5312.917341802821,
+    "fee": -57.348184917,
+    "fundingFee": 351.88220071982136,
+    "closed_at": "2026-11-21T11:31:28+08:00"
+   },
+   {
+    "instId": "BCH-USDT-SWAP",
+    "symbol": "BCH",
+    "direction": "空",
+    "openAvgPx": 205.4000086067161,
+    "closeAvgPx": 194.0,
+    "size": 1394.26,
+    "realizedPnl": 1737.7276663691957,
+    "fee": -11.14190936,
+    "fundingFee": 159.41197572919563,
+    "closed_at": "2026-11-20T23:19:45+08:00"
+   },
+   {
+    "instId": "AAVE-USDT-SWAP",
+    "symbol": "AAVE",
+    "direction": "空",
+    "openAvgPx": 107.764073413583,
+    "closeAvgPx": 100.87982463961956,
+    "size": 2018.7,
+    "realizedPnl": 1653.5733391382932,
+    "fee": -21.05947185,
+    "fundingFee": 284.90951098829316,
+    "closed_at": "2026-11-20T14:16:52+08:00"
+   },
+   {
+    "instId": "JUP-USDT-SWAP",
+    "symbol": "JUP",
+    "direction": "多",
+    "openAvgPx": 0.2758051315789492,
+    "closeAvgPx": 0.2749444078947368,
+    "size": 1520.0,
+    "realizedPnl": -16.97479740002848,
+    "fee": -3.6837854,
+    "fundingFee": -0.208012,
+    "closed_at": "2026-11-19T20:04:55+08:00"
+   },
+   {
+    "instId": "ADA-USDT-SWAP",
+    "symbol": "ADA",
+    "direction": "空",
+    "openAvgPx": 0.1502601018018804,
+    "closeAvgPx": 0.15809801733167,
+    "size": 2997.98,
+    "realizedPnl": -2388.209670982666,
+    "fee": -46.2195401,
+    "fundingFee": 7.801269117196713,
+    "closed_at": "2026-11-19T19:45:22+08:00"
+   }
+  ]
+ },
+ "universe": {
+  "count": 30,
+  "coins": [
+   {
+    "symbol": "LTC",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": true
+   },
+   {
+    "symbol": "SHIB",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": true
+   },
+   {
+    "symbol": "XRP",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": true
+   },
+   {
+    "symbol": "ETH",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": true
+   },
+   {
+    "symbol": "DOGE",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": true
+   },
+   {
+    "symbol": "SOL",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": true
+   },
+   {
+    "symbol": "BTC",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "ZEC",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "RIVER",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "HYPE",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "PIEVERSE",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "PEPE",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "WLFI",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "TRUMP",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "NEAR",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "CASHCAT",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "PUMP",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "UNI",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "RE",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "WLD",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "LIT",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "VANA",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "ENA",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "SUI",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "ADA",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "BCH",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "LINK",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "AKE",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "BNB",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   },
+   {
+    "symbol": "PONS",
+    "rank": null,
+    "vol3d_avg_usdt": null,
+    "added_at": null,
+    "has_position": false
+   }
+  ]
+ },
+ "trades": {
+  "lifetime_pnl": 13076.65,
+  "total_fees": -1021.4917,
+  "total_funding": -2278.7511,
+  "count": 50,
+  "recent": [
+   {
+    "instId": "BTC-USDT-SWAP",
+    "symbol": "BTC",
+    "direction": "多",
+    "openAvgPx": 60442.03,
+    "closeAvgPx": 60475.8,
+    "size": 0.01,
+    "realizedPnl": -0.0026688915,
+    "fee": -0.0060458915,
+    "fundingFee": 0.0,
+    "closed_at": "2026-12-01T14:48:33+08:00"
+   },
+   {
+    "instId": "MET-USDT-SWAP",
+    "symbol": "MET",
+    "direction": "空",
+    "openAvgPx": 0.219900031118718,
+    "closeAvgPx": 0.1964976349774389,
+    "size": 6427.0,
+    "realizedPnl": 1474.7503488130935,
+    "fee": -13.380939,
+    "fundingFee": -15.940712186914126,
+    "closed_at": "2026-11-27T22:48:00+08:00"
+   },
+   {
+    "instId": "BTC-USDT-SWAP",
+    "symbol": "BTC",
+    "direction": "空",
+    "openAvgPx": 60280.35270065304,
+    "closeAvgPx": 61936.51843058774,
+    "size": 47.47,
+    "realizedPnl": -789.6037040208,
+    "fee": -29.008174363,
+    "fundingFee": 25.5863423422,
+    "closed_at": "2026-11-27T10:26:18+08:00"
+   },
+   {
+    "instId": "ZRO-USDT-SWAP",
+    "symbol": "ZRO",
+    "direction": "空",
+    "openAvgPx": 1.1323,
+    "closeAvgPx": 0.9839,
+    "size": 19.0,
+    "realizedPnl": 2.808693007311125,
+    "fee": -0.0201039,
+    "fundingFee": 0.0091969073111249,
+    "closed_at": "2026-11-25T20:42:23+08:00"
+   },
+   {
+    "instId": "ENA-USDT-SWAP",
+    "symbol": "ENA",
+    "direction": "空",
+    "openAvgPx": 0.1087700438596492,
+    "closeAvgPx": 0.1150020175438596,
+    "size": 2280.0,
+    "realizedPnl": -153.31799399999713,
+    "fee": -2.53993,
+    "fundingFee": 21.206536,
+    "closed_at": "2026-11-24T02:30:32+08:00"
+   },
+   {
+    "instId": "BTC-USDT-SWAP",
+    "symbol": "BTC",
+    "direction": "空",
+    "openAvgPx": 62769.89993708054,
+    "closeAvgPx": 57507.33352978188,
+    "size": 95.36,
+    "realizedPnl": 5312.917341802821,
+    "fee": -57.348184917,
+    "fundingFee": 351.88220071982136,
+    "closed_at": "2026-11-21T11:31:28+08:00"
+   },
+   {
+    "instId": "BCH-USDT-SWAP",
+    "symbol": "BCH",
+    "direction": "空",
+    "openAvgPx": 205.4000086067161,
+    "closeAvgPx": 194.0,
+    "size": 1394.26,
+    "realizedPnl": 1737.7276663691957,
+    "fee": -11.14190936,
+    "fundingFee": 159.41197572919563,
+    "closed_at": "2026-11-20T23:19:45+08:00"
+   },
+   {
+    "instId": "AAVE-USDT-SWAP",
+    "symbol": "AAVE",
+    "direction": "空",
+    "openAvgPx": 107.764073413583,
+    "closeAvgPx": 100.87982463961956,
+    "size": 2018.7,
+    "realizedPnl": 1653.5733391382932,
+    "fee": -21.05947185,
+    "fundingFee": 284.90951098829316,
+    "closed_at": "2026-11-20T14:16:52+08:00"
+   },
+   {
+    "instId": "JUP-USDT-SWAP",
+    "symbol": "JUP",
+    "direction": "多",
+    "openAvgPx": 0.2758051315789492,
+    "closeAvgPx": 0.2749444078947368,
+    "size": 1520.0,
+    "realizedPnl": -16.97479740002848,
+    "fee": -3.6837854,
+    "fundingFee": -0.208012,
+    "closed_at": "2026-11-19T20:04:55+08:00"
+   },
+   {
+    "instId": "ADA-USDT-SWAP",
+    "symbol": "ADA",
+    "direction": "空",
+    "openAvgPx": 0.1502601018018804,
+    "closeAvgPx": 0.15809801733167,
+    "size": 2997.98,
+    "realizedPnl": -2388.209670982666,
+    "fee": -46.2195401,
+    "fundingFee": 7.801269117196713,
+    "closed_at": "2026-11-19T19:45:22+08:00"
+   },
+   {
+    "instId": "NEAR-USDT-SWAP",
+    "symbol": "NEAR",
+    "direction": "多",
+    "openAvgPx": 3.409993453145058,
+    "closeAvgPx": 3.2100686777920413,
+    "size": 779.0,
+    "realizedPnl": -1585.5398348000008,
+    "fee": -25.4530858,
+    "fundingFee": -2.672749,
+    "closed_at": "2026-11-19T19:33:28+08:00"
+   },
+   {
+    "instId": "ARB-USDT-SWAP",
+    "symbol": "ARB",
+    "direction": "空",
+    "openAvgPx": 0.1239880154619307,
+    "closeAvgPx": 0.1291488938797042,
+    "size": 32415.1,
+    "realizedPnl": -3372.095593987112,
+    "fee": -33.23929115,
+    "fundingFee": -1427.3962563374143,
+    "closed_at": "2026-11-19T18:48:02+08:00"
+   },
+   {
+    "instId": "LIT-USDT-SWAP",
+    "symbol": "LIT",
+    "direction": "多",
+    "openAvgPx": 2.9613161073825527,
+    "closeAvgPx": 2.6968485458612976,
+    "size": 447.0,
+    "realizedPnl": -1191.885196600011,
+    "fee": -9.0619508,
+    "fundingFee": -3.04479385,
+    "closed_at": "2026-11-19T16:14:35+08:00"
+   },
+   {
+    "instId": "SUI-USDT-SWAP",
+    "symbol": "SUI",
+    "direction": "空",
+    "openAvgPx": 0.7109462933110372,
+    "closeAvgPx": 0.73792,
+    "size": 59800.0,
+    "realizedPnl": -1638.8058939699754,
+    "fee": -30.08281737,
+    "fundingFee": 4.3045834,
+    "closed_at": "2026-11-19T15:16:18+08:00"
+   },
+   {
+    "instId": "MET-USDT-SWAP",
+    "symbol": "MET",
+    "direction": "空",
+    "openAvgPx": 0.2641,
+    "closeAvgPx": 0.277,
+    "size": 12958.0,
+    "realizedPnl": -1693.4571165472287,
+    "fee": -35.057869,
+    "fundingFee": 13.182752452771298,
+    "closed_at": "2026-11-19T12:02:00+08:00"
+   },
+   {
+    "instId": "PEPE-USDT-SWAP",
+    "symbol": "PEPE",
+    "direction": "空",
+    "openAvgPx": 3.8e-06,
+    "closeAvgPx": 3.75e-06,
+    "size": 718.6,
+    "realizedPnl": 51.39208302775413,
+    "fee": -27.12715,
+    "fundingFee": -280.7807669722459,
+    "closed_at": "2026-11-19T09:10:45+08:00"
+   },
+   {
+    "instId": "ZRO-USDT-SWAP",
+    "symbol": "ZRO",
+    "direction": "空",
+    "openAvgPx": 1.4002,
+    "closeAvgPx": 1.3052,
+    "size": 19.0,
+    "realizedPnl": 1.7445629072406852,
+    "fee": -0.0257013,
+    "fundingFee": -0.0347357927593149,
+    "closed_at": "2026-11-19T01:09:01+08:00"
+   },
+   {
+    "instId": "ZAMA-USDT-SWAP",
+    "symbol": "ZAMA",
+    "direction": "多",
+    "openAvgPx": 0.063,
+    "closeAvgPx": 0.06022,
+    "size": 19.0,
+    "realizedPnl": -5.310889499871247,
+    "fee": -0.117059,
+    "fundingFee": 0.0881695001287529,
+    "closed_at": "2026-11-19T00:42:29+08:00"
+   },
+   {
+    "instId": "NEAR-USDT-SWAP",
+    "symbol": "NEAR",
+    "direction": "多",
+    "openAvgPx": 3.3717556681138445,
+    "closeAvgPx": 3.183788953207911,
+    "size": 414.6,
+    "realizedPnl": -814.8387153839632,
+    "fee": -13.589644,
+    "fundingFee": -21.939071383962876,
+    "closed_at": "2026-11-19T00:17:28+08:00"
+   },
+   {
+    "instId": "BNB-USDT-SWAP",
+    "symbol": "BNB",
+    "direction": "多",
+    "openAvgPx": 597.957907542579,
+    "closeAvgPx": 585.9,
+    "size": 6576.0,
+    "realizedPnl": -872.0847960554404,
+    "fee": -38.925248,
+    "fundingFee": -40.23154805544031,
+    "closed_at": "2026-11-18T22:36:39+08:00"
+   },
+   {
+    "instId": "LIT-USDT-SWAP",
+    "symbol": "LIT",
+    "direction": "多",
+    "openAvgPx": 2.943260641399417,
+    "closeAvgPx": 2.8868696793002915,
+    "size": 343.0,
+    "realizedPnl": -206.46446735000046,
+    "fee": -9.9986735,
+    "fundingFee": -3.04479385,
+    "closed_at": "2026-11-18T07:15:30+08:00"
+   },
+   {
+    "instId": "BNB-USDT-SWAP",
+    "symbol": "BNB",
+    "direction": "空",
+    "openAvgPx": 586.2915574861627,
+    "closeAvgPx": 599.3721151825124,
+    "size": 14273.0,
+    "realizedPnl": -2100.450920995535,
+    "fee": -84.614888,
+    "fundingFee": -148.8480329955354,
+    "closed_at": "2026-11-18T07:11:52+08:00"
+   },
+   {
+    "instId": "NEAR-USDT-SWAP",
+    "symbol": "NEAR",
+    "direction": "空",
+    "openAvgPx": 3.1571232954545456,
+    "closeAvgPx": 3.356488181818182,
+    "size": 880.0,
+    "realizedPnl": -1783.0708904999976,
+    "fee": -28.6598905,
+    "fundingFee": 0.0,
+    "closed_at": "2026-11-18T07:06:34+08:00"
+   },
+   {
+    "instId": "ENA-USDT-SWAP",
+    "symbol": "ENA",
+    "direction": "空",
+    "openAvgPx": 0.1139,
+    "closeAvgPx": 0.1184093233082707,
+    "size": 1330.0,
+    "realizedPnl": -61.21149400000031,
+    "fee": -1.544857,
+    "fundingFee": 0.307363,
+    "closed_at": "2026-11-17T20:24:26+08:00"
+   },
+   {
+    "instId": "INJ-USDT-SWAP",
+    "symbol": "INJ",
+    "direction": "空",
+    "openAvgPx": 7.418,
+    "closeAvgPx": 6.997,
+    "size": 15357.0,
+    "realizedPnl": 2083.534738078884,
+    "fee": -7.84496988,
+    "fundingFee": 1444.850007958884,
+    "closed_at": "2026-11-17T06:44:30+08:00"
+   },
+   {
+    "instId": "PEPE-USDT-SWAP",
+    "symbol": "PEPE",
+    "direction": "空",
+    "openAvgPx": 3.92e-06,
+    "closeAvgPx": 3.91e-06,
+    "size": 289.2,
+    "realizedPnl": 72.96743390248203,
+    "fee": -11.32218,
+    "fundingFee": 55.36961390248203,
+    "closed_at": "2026-11-16T00:18:53+08:00"
+   },
+   {
+    "instId": "OP-USDT-SWAP",
+    "symbol": "OP",
+    "direction": "空",
+    "openAvgPx": 0.0746778337746429,
+    "closeAvgPx": 0.082,
+    "size": 295334.0,
+    "realizedPnl": -4575.178496282881,
+    "fee": -19.577479449,
+    "fundingFee": -1787.6816768342671,
+    "closed_at": "2026-11-15T19:28:17+08:00"
+   },
+   {
+    "instId": "MET-USDT-SWAP",
+    "symbol": "MET",
+    "direction": "空",
+    "openAvgPx": 0.311472710551791,
+    "closeAvgPx": 0.2696,
+    "size": 10330.0,
+    "realizedPnl": 4283.602553750815,
+    "fee": -21.6575015,
+    "fundingFee": -20.190944749195296,
+    "closed_at": "2026-11-15T14:02:28+08:00"
+   },
+   {
+    "instId": "ADA-USDT-SWAP",
+    "symbol": "ADA",
+    "direction": "空",
+    "openAvgPx": 0.1513591935854189,
+    "closeAvgPx": 0.1512,
+    "size": 1132.42,
+    "realizedPnl": -42.55673426832683,
+    "fee": -1.8361925,
+    "fundingFee": -43.4529301683339,
+    "closed_at": "2026-11-15T11:01:43+08:00"
+   },
+   {
+    "instId": "BTC-USDT-SWAP",
+    "symbol": "BTC",
+    "direction": "空",
+    "openAvgPx": 62733.33498733108,
+    "closeAvgPx": 65296.246576576574,
+    "size": 71.04,
+    "realizedPnl": -1866.1685003715,
+    "fee": -45.4761073715,
+    "fundingFee": 0.0,
+    "closed_at": "2026-11-15T11:00:57+08:00"
+   }
+  ],
+  "funding_note": "资金费为已平仓口径：持仓期间的资金费在平仓时一并结算计入本表，在持仓的资金费要等平仓后才会出现"
+ },
+ "candles": {
+  "interval": "1h",
+  "points": [
+   {
+    "t": "2026-12-01T16:00:00+08:00",
+    "open": 102699.45,
+    "high": 102713.62,
+    "low": 102638.82,
+    "close": 102713.62
+   },
+   {
+    "t": "2026-12-01T18:00:00+08:00",
+    "open": 102143.25,
+    "high": 102143.25,
+    "low": 102143.25,
+    "close": 102143.25
+   }
+  ]
+ },
+ "drawdown_series": [
+  {
+   "t": "2026-12-01T16:00:00+08:00",
+   "dd_pct": 0.0
+  },
+  {
+   "t": "2026-12-01T18:00:00+08:00",
+   "dd_pct": -0.5553
+  }
+ ],
+ "funding_by_coin": [
+  {
+   "instId": "AAVE-USDT-SWAP",
+   "symbol": "AAVE",
+   "funding_total": 284.9095
+  },
+  {
+   "instId": "ADA-USDT-SWAP",
+   "symbol": "ADA",
+   "funding_total": -85.0273
+  },
+  {
+   "instId": "ARB-USDT-SWAP",
+   "symbol": "ARB",
+   "funding_total": -1771.8597
+  },
+  {
+   "instId": "AVAX-USDT-SWAP",
+   "symbol": "AVAX",
+   "funding_total": -3.545
+  },
+  {
+   "instId": "BCH-USDT-SWAP",
+   "symbol": "BCH",
+   "funding_total": 170.6493
+  },
+  {
+   "instId": "BNB-USDT-SWAP",
+   "symbol": "BNB",
+   "funding_total": -457.6951
+  },
+  {
+   "instId": "BTC-USDT-SWAP",
+   "symbol": "BTC",
+   "funding_total": 381.6643
+  },
+  {
+   "instId": "ENA-USDT-SWAP",
+   "symbol": "ENA",
+   "funding_total": 21.8162
+  },
+  {
+   "instId": "GRAM-USDT-SWAP",
+   "symbol": "GRAM",
+   "funding_total": -10.3249
+  },
+  {
+   "instId": "INJ-USDT-SWAP",
+   "symbol": "INJ",
+   "funding_total": 1444.85
+  },
+  {
+   "instId": "JUP-USDT-SWAP",
+   "symbol": "JUP",
+   "funding_total": -0.208
+  },
+  {
+   "instId": "LINK-USDT-SWAP",
+   "symbol": "LINK",
+   "funding_total": 8.7921
+  },
+  {
+   "instId": "LIT-USDT-SWAP",
+   "symbol": "LIT",
+   "funding_total": -6.7497
+  },
+  {
+   "instId": "LTC-USDT-SWAP",
+   "symbol": "LTC",
+   "funding_total": -12.6757
+  },
+  {
+   "instId": "MET-USDT-SWAP",
+   "symbol": "MET",
+   "funding_total": -22.9489
+  },
+  {
+   "instId": "NEAR-USDT-SWAP",
+   "symbol": "NEAR",
+   "funding_total": -25.909
+  },
+  {
+   "instId": "OP-USDT-SWAP",
+   "symbol": "OP",
+   "funding_total": -1924.0154
+  },
+  {
+   "instId": "PEPE-USDT-SWAP",
+   "symbol": "PEPE",
+   "funding_total": -134.946
+  },
+  {
+   "instId": "SHIB-USDT-SWAP",
+   "symbol": "SHIB",
+   "funding_total": -127.2515
+  },
+  {
+   "instId": "SUI-USDT-SWAP",
+   "symbol": "SUI",
+   "funding_total": 4.3046
+  },
+  {
+   "instId": "XRP-USDT-SWAP",
+   "symbol": "XRP",
+   "funding_total": -12.6497
+  },
+  {
+   "instId": "ZAMA-USDT-SWAP",
+   "symbol": "ZAMA",
+   "funding_total": 0.0882
+  },
+  {
+   "instId": "ZRO-USDT-SWAP",
+   "symbol": "ZRO",
+   "funding_total": -0.0193
+  }
+ ],
+ "decision_log": [
+  {
+   "t": "2026-12-01 17:37:38",
+   "scanned_coins": 30,
+   "sleeves": [
+    "donchian_1d",
+    "fast_15m"
+   ],
+   "decisions": 0,
+   "nearest": [
+    {
+     "symbol": "BTC",
+     "sleeve": "donchian_1d",
+     "dist_pct": 7.52,
+     "note": "离向下突破还差 7.52%"
+    },
+    {
+     "symbol": "ETH",
+     "sleeve": "donchian_1d",
+     "dist_pct": 7.72,
+     "note": "离向下突破还差 7.72%"
+    },
+    {
+     "symbol": "XRP",
+     "sleeve": "donchian_1d",
+     "dist_pct": 8.83,
+     "note": "离向下突破还差 8.83%"
+    },
+    {
+     "symbol": "SHIB",
+     "sleeve": "donchian_1d",
+     "dist_pct": 9.08,
+     "note": "离向下突破还差 9.08%"
+    },
+    {
+     "symbol": "SOL",
+     "sleeve": "donchian_1d",
+     "dist_pct": 10.65,
+     "note": "离向下突破还差 10.65%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-01 17:52:21",
+   "scanned_coins": 30,
+   "sleeves": [
+    "donchian_1d",
+    "fast_15m"
+   ],
+   "decisions": 0,
+   "nearest": [
+    {
+     "symbol": "SOL",
+     "sleeve": "fast_15m",
+     "dist_pct": 0.63,
+     "note": "量已达标，离向上突破还差 0.63%"
+    },
+    {
+     "symbol": "NEAR",
+     "sleeve": "fast_15m",
+     "dist_pct": 1.27,
+     "note": "量已达标，离向上突破还差 1.27%"
+    },
+    {
+     "symbol": "CASHCAT",
+     "sleeve": "fast_15m",
+     "dist_pct": 1.68,
+     "note": "量已达标，离向下突破还差 1.68%"
+    },
+    {
+     "symbol": "PUMP",
+     "sleeve": "fast_15m",
+     "dist_pct": 1.83,
+     "note": "量已达标，离向上突破还差 1.83%"
+    },
+    {
+     "symbol": "BTC",
+     "sleeve": "donchian_1d",
+     "dist_pct": 7.52,
+     "note": "离向下突破还差 7.52%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-01 18:07:17",
+   "scanned_coins": 30,
+   "sleeves": [
+    "donchian_1d",
+    "fast_15m"
+   ],
+   "decisions": 0,
+   "nearest": [
+    {
+     "symbol": "RE",
+     "sleeve": "fast_15m",
+     "dist_pct": 0.11,
+     "note": "量已达标，离向下突破还差 0.11%"
+    },
+    {
+     "symbol": "LINK",
+     "sleeve": "fast_15m",
+     "dist_pct": 1.43,
+     "note": "量已达标，离向上突破还差 1.43%"
+    },
+    {
+     "symbol": "BTC",
+     "sleeve": "donchian_1d",
+     "dist_pct": 7.52,
+     "note": "离向下突破还差 7.52%"
+    },
+    {
+     "symbol": "ETH",
+     "sleeve": "donchian_1d",
+     "dist_pct": 7.72,
+     "note": "离向下突破还差 7.72%"
+    },
+    {
+     "symbol": "XRP",
+     "sleeve": "donchian_1d",
+     "dist_pct": 8.83,
+     "note": "离向下突破还差 8.83%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-01 18:22:29",
+   "scanned_coins": 30,
+   "sleeves": [
+    "donchian_1d",
+    "fast_15m"
+   ],
+   "decisions": 0,
+   "nearest": [
+    {
+     "symbol": "BNB",
+     "sleeve": "fast_15m",
+     "dist_pct": 0.7,
+     "note": "量已达标，离向上突破还差 0.70%"
+    },
+    {
+     "symbol": "BTC",
+     "sleeve": "donchian_1d",
+     "dist_pct": 7.52,
+     "note": "离向下突破还差 7.52%"
+    },
+    {
+     "symbol": "ETH",
+     "sleeve": "donchian_1d",
+     "dist_pct": 7.72,
+     "note": "离向下突破还差 7.72%"
+    },
+    {
+     "symbol": "XRP",
+     "sleeve": "donchian_1d",
+     "dist_pct": 8.83,
+     "note": "离向下突破还差 8.83%"
+    },
+    {
+     "symbol": "SHIB",
+     "sleeve": "donchian_1d",
+     "dist_pct": 9.08,
+     "note": "离向下突破还差 9.08%"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-01 18:37:26",
+   "scanned_coins": 30,
+   "sleeves": [
+    "donchian_1d",
+    "fast_15m"
+   ],
+   "decisions": 0,
+   "nearest": [
+    {
+     "symbol": "BTC",
+     "sleeve": "donchian_1d",
+     "dist_pct": 7.52,
+     "note": "离向下突破还差 7.52%"
+    },
+    {
+     "symbol": "ETH",
+     "sleeve": "donchian_1d",
+     "dist_pct": 7.72,
+     "note": "离向下突破还差 7.72%"
+    },
+    {
+     "symbol": "XRP",
+     "sleeve": "donchian_1d",
+     "dist_pct": 8.83,
+     "note": "离向下突破还差 8.83%"
+    },
+    {
+     "symbol": "SHIB",
+     "sleeve": "donchian_1d",
+     "dist_pct": 9.08,
+     "note": "离向下突破还差 9.08%"
+    },
+    {
+     "symbol": "SOL",
+     "sleeve": "donchian_1d",
+     "dist_pct": 10.65,
+     "note": "离向下突破还差 10.65%"
+    }
+   ]
+  }
+ ],
+ "events_feed": [
+  {
+   "t": "2026-12-01 14:41",
+   "kind": "system",
+   "text": "接管对账完成：权益 102,664 USDT，6 个存量空仓全部浮盈，正式收养管理"
+  },
+  {
+   "t": "2026-12-01 15:23",
+   "kind": "strategy",
+   "text": "币池轮换：14 个币换入、14 个换出，持仓币全部保留"
+  },
+  {
+   "t": "2026-12-01 15:51",
+   "kind": "system",
+   "text": "欧易接口故障（50001 服务暂时不可用），该轮交易循环跳过，仓位止损均挂在交易所"
+  },
+  {
+   "t": "2026-12-01 16:06",
+   "kind": "system",
+   "text": "欧易接口恢复，交易循环自动补跑持仓管理，故障计数清零"
+  },
+  {
+   "t": "2026-12-01 16:22",
+   "kind": "strategy",
+   "text": "回测证伪 ema_4h 并停用；随后查出停用未真正生效的程序问题，当天修复并验证（期间未产生任何交易）"
+  },
+  {
+   "t": "2026-12-01 16:44",
+   "kind": "stop",
+   "text": "SOL 空仓止损收紧：86.46 → 86.30（保本/移动止损通道首次真实验证）"
+  },
+  {
+   "t": "2026-12-01 16:52",
+   "kind": "strategy",
+   "text": "按用户授权放开单策略持仓数量上限（日线、超短线各 15 个），账户级风控线不变"
+  }
+ ],
+ "exposure": {
+  "long_notional": 0.0,
+  "short_notional": 81085.05,
+  "net_notional": -81085.05,
+  "total_notional": 81085.05,
+  "long_pct": 0.0,
+  "short_pct": 100.0,
+  "stress_plus10": -8108.51,
+  "stress_minus10": 8108.51,
+  "note": "压力估算为粗略口径：假设全市场同涨/同跌 10%、持仓数量不变，未考虑止损触发；真实最坏情况以各仓止损价为准（见各仓 pnl_at_sl）"
+ },
+ "performance": {
+  "total_trades": 50,
+  "win_rate": 48.0,
+  "avg_win": 1756.1094,
+  "avg_loss": -1118.0759,
+  "profit_factor": 1.4498,
+  "best_trade": {
+   "instId": "BTC-USDT-SWAP",
+   "symbol": "BTC",
+   "pnl": 5312.9173
+  },
+  "worst_trade": {
+   "instId": "OP-USDT-SWAP",
+   "symbol": "OP",
+   "pnl": -4575.1785
+  },
+  "gross_profit": 42146.626,
+  "gross_loss": -29069.973,
+  "note": "绩效为已平仓口径：仅统计缓存中的已平仓记录（含接管前记录），在持仓浮盈亏不计入"
+ },
+ "daily_pnl": [
+  {
+   "date": "2026-11-13",
+   "pnl": -851.3307,
+   "trades": 2
+  },
+  {
+   "date": "2026-11-14",
+   "pnl": 3143.7543,
+   "trades": 8
+  },
+  {
+   "date": "2026-11-15",
+   "pnl": 17066.1378,
+   "trades": 14
+  },
+  {
+   "date": "2026-11-16",
+   "pnl": 72.9674,
+   "trades": 1
+  },
+  {
+   "date": "2026-11-17",
+   "pnl": 2022.3232,
+   "trades": 2
+  },
+  {
+   "date": "2026-11-18",
+   "pnl": -4962.0711,
+   "trades": 4
+  },
+  {
+   "date": "2026-11-19",
+   "pnl": -12653.9811,
+   "trades": 11
+  },
+  {
+   "date": "2026-11-20",
+   "pnl": 3391.301,
+   "trades": 2
+  },
+  {
+   "date": "2026-11-21",
+   "pnl": 5312.9173,
+   "trades": 1
+  },
+  {
+   "date": "2026-11-24",
+   "pnl": -153.318,
+   "trades": 1
+  },
+  {
+   "date": "2026-11-25",
+   "pnl": 2.8087,
+   "trades": 1
+  },
+  {
+   "date": "2026-11-27",
+   "pnl": 685.1466,
+   "trades": 2
+  },
+  {
+   "date": "2026-12-01",
+   "pnl": -0.0027,
+   "trades": 1
+  }
+ ],
+ "schedule_hints": {
+  "last_rotation_at": "2026-12-01T15:23:25+08:00",
+  "next_rotation_at": "2026-12-04T15:23:25+08:00"
+ },
+ "reviews": {
+  "daily": {
+   "date": "2026-12-01",
+   "text": "# 接管首日复盘（2026-12-01）\n\n## 账户\n- 权益：接管时 102,664 USDT → 今日最高 102,713.62 → 最新约 102,355（随行情浮动）\n- 停手线（峰值一半）：51,356.81 USDT，目前离得很远\n- 持仓：6 个存量空仓（ETH、SHIB、SOL、DOGE、LTC、XRP），全部浮盈中，已正式收养管理，止损止盈都挂在交易所，不会裸奔\n\n## 今日交易：新开仓 0 笔、平仓 0 笔\n不是没跑，是没信号。交易循环每 15 分钟一轮全跑了：\n- 日线策略：今天的日线已评估（16:52 补跑评估），30 个币没有一个突破 20 日高低点，不触发开仓\n- 超短线策略：逐根 15 分钟 K 线评估（最新算到 17:07 那根），没有一个同时满足突破 + 放量条件\n- 无信号不开仓是策略本身的纪律；为了显得在干活而乱开仓，那是烧钱\n\n## 今日做过的实事\n- SOL 止损实测收紧：86.46 → 86.30，保本/移动止损的通道已在真实条件下验证通过\n- 四个策略全部回测核查：ema_4h 与 fast_1h 被证伪停用；fast_15m 换验证过的参数、0.5% 小风险试运行；日线策略通过核查（信号质量为正），保留原参数\n- 币池轮换：14 个进、14 个出，持仓币全保留\n- 看板建成并升级近实时（价格 10 秒刷新、账户 2 分钟对齐）\n- 15:51 欧易接口故障一次（50001），约 15 分钟后自愈，期间仓位止损都在交易所挂着\n\n## 历史成绩（不是今天的）\n- 已平仓共 50 笔，已实现盈亏 +13,076.65 USDT，手续费 −1,049.55，资金费 −2,275.99\n- 注意：这 50 笔是接管之前 Grok 时期留下的，不是我今天赚的\n\n## 接下来\n- 明早 09:30 出第一份正式日报；今晚起每 2 小时一份巡检小结\n- 超短线试运行继续攒样本，12 月 15 日正式验收\n- 日线策略等突破信号，出了第一笔我立刻报告\n"
+  },
+  "weekly": null,
+  "digests": [
+   {
+    "t": "2026-12-01T18:02:11+08:00",
+    "equity": 102322.57,
+    "positions": 6,
+    "upl": 4328.7,
+    "news_level": "caution",
+    "note": "全部正常：消息扫描9分钟前更新，交易循环10分钟前更新，接口连续失败0次，权益102322.57较峰值仅跌0.38%，6个 legacy 空头持仓浮盈约4328.70 USDT，消息面 caution 偏空。"
+   }
+  ]
+ },
+ "news_items_all": [
+  {
+   "title": "Hyperliquid巨鲸今日累计平掉约1.21亿美元BTC空头（最后一次平仓北京时间10:15）",
+   "source": "https://www.tradingview.com/news/newsbtc:e0fa8885c094b:0-bitcoin-whale-closes-121-million-in-shorts-in-just-over-five-hours/",
+   "time": "2026-12-01",
+   "level": "normal"
+  },
+  {
+   "title": "币安全面解除10月29日63亿美元被盗事件后的提币暂停，称已用自有资金补足约95%损失",
+   "source": "https://www.thebtcmedia.com/news/binance-fully-lifts-withdrawal-suspension-a-month-after-63-billion-hack",
+   "time": "2026-12-01T17:53:03+08:00",
+   "level": "normal"
+  },
+  {
+   "title": "沉睡约三年的PEPE巨鲸钱包转移约1.06万亿枚PEPE（约367万美元）及4334枚ETH，分析认为更可能是钱包迁移而非立即抛售",
+   "source": "https://www.instagram.com/reel/DgZgxDHBRl6/",
+   "time": "2026-12-01",
+   "level": "caution"
+  },
+  {
+   "title": "币安SAFU将最后7500枚BTC（约4.45亿美元）换成5亿美元USDC，基金现约5亿美元，仅为10亿美元目标一半",
+   "source": "https://www.blocktempo.com/binance-safu-fund-exits-bitcoin-swaps-7500-btc-for-usdc/",
+   "time": "2026-12-01",
+   "level": "caution"
+  },
+  {
+   "title": "Dolomite约1.05亿美元USD1借贷池流动性枯竭，约8400万美元仍被锁定（USD1曾脱锚至0.94美元后恢复）",
+   "source": "https://bitquery.io/investigations/usd1-dolomite-pool-stuck-lenders",
+   "time": "2026-12-01",
+   "level": "caution"
+  },
+  {
+   "title": "Ripple 12月1日按惯例释放约9亿枚XRP托管（约8.5亿美元）",
+   "source": "https://medium.com/@ztxexexchange/ztxex-daily-crypto-news-highlights-72bce44b15e1",
+   "time": "2026-12-01",
+   "level": "caution"
+  },
+  {
+   "title": "PeckShield：11月全行业共64起重大黑客事件，损失约2.688亿美元（环比降约96%，次数为年内最高）",
+   "source": "https://en.coinotag.com/crypto-hacks-hit-64-in-november-2026-record",
+   "time": "2026-12-01",
+   "level": "caution"
+  },
+  {
+   "title": "Liquid Network 9月被盗案的598.5枚BTC经混币器转移，578.5枚仍未动用，无新增损失",
+   "source": "https://bullrunflash.com/2026/12/01/598-5-btc-from-liquid-exploit-moves-after-federation-restores-reserves/",
+   "time": "2026-12-01",
+   "level": "caution"
+  },
+  {
+   "title": "ENA 12月1–2日计划内代币解锁，规模口径不一（约410万至2940万美元）",
+   "source": "https://tokenomist.ai/ethena/claim",
+   "time": "2026-12-01",
+   "level": "caution"
+  },
+  {
+   "title": "Cosmos Hub 仍未恢复出块，重启定于今晚19:00（北京时间）",
+   "source": "https://www.kucoin.com/news/flash/cosmos-hub-releases-emergency-upgrade-v29-2-0-network-to-restart-at-19-00-utc-8",
+   "time": "2026-12-01",
+   "level": "caution"
+  },
+  {
+   "title": "比特币现货ETF 11月30日净流出4.235亿美元，连续第9个交易日净流出",
+   "source": "https://farside.co.uk/btc/",
+   "time": "2026-11-30",
+   "level": "caution"
+  }
+ ],
+ "estimate_errors": {
+  "count": 18,
+  "last": {
+   "t": "2026-12-01T18:51:04+08:00",
+   "est": 102142.578,
+   "actual": 102143.2456,
+   "err_usdt": -0.6676,
+   "err_pct": -0.0007
+  },
+  "mean_abs_err_usdt": 11.3083,
+  "mean_abs_err_pct": 0.0111,
+  "note": "页面实时估算与交易所对账的差值统计"
+ }
+}
